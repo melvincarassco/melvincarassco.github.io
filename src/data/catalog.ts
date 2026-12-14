@@ -79,6 +79,18 @@ export const CORE_PROJECTS: CoreProject[] = [
     stack: ["React", "TypeScript", "Interactive SVG", "GitHub Pages"],
     metric: "4 End-to-End Interactive Case Studies",
   },
+  {
+    id: "cookbook-ocr-rag",
+    tag: "05 · Multimodal OCR & Fine-Tuned AI",
+    name: "Cookbook OCR RAG & Flavor Guide",
+    headline: "3-Tier OCR Fallback + QLoRA Chef Model on HF Hub",
+    description:
+      "Resumable 320-page PDF ingestion (PyMuPDF -> RapidOCR -> Ollama Vision), Qdrant hybrid search, Flavonomics-style interactive Chef's Flavor Guide, and Qwen2.5-3B fine-tuned via Unsloth QLoRA.",
+    liveUrl: "https://melvincarassco.github.io/cookbook-ocr-rag/",
+    repoUrl: "https://github.com/melvincarassco/cookbook-ocr-rag",
+    stack: ["PyMuPDF", "RapidOCR", "Qdrant", "Unsloth QLoRA", "React"],
+    metric: "HF Model + Dataset Published · Live Chef Guide",
+  },
 ];
 
 export const MARKETPLACE_AGENTS: MarketplaceAgent[] = [
